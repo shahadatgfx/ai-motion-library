@@ -9,7 +9,7 @@ import Link from "next/link";
 export const metadata: Metadata = {
   title: "AI Motion Library by Shahadat GFX — 100 AI Video Codes",
   description: "Created by Shahadat GFX. See every camera move, effect and transformation before you generate. Interactive previews and prompt builder for Google Flow, Kling, Higgsfield and Seedance.",
-  authors: [{ name: "Shahadat GFX", url: "https://shahadatgfx3.github.io/" }],
+  authors: [{ name: "Shahadat GFX", url: "https://shahadatgfx.github.io/" }],
   creator: "Shahadat GFX",
 };
 export const viewport: Viewport = { themeColor: "#0B0D12" };
@@ -35,7 +35,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
                 <span className="flex flex-wrap gap-x-4 gap-y-2">
                   <a href="https://www.behance.net/shahadatgfx" target="_blank" rel="noreferrer" className="hover:text-fg">Behance</a>
                   <a href="https://www.instagram.com/shahadatgfx1" target="_blank" rel="noreferrer" className="hover:text-fg">Instagram</a>
-                  <a href="https://shahadatgfx3.github.io/" target="_blank" rel="noreferrer" className="hover:text-fg">Website</a>
+                  <a href="https://shahadatgfx.github.io/" target="_blank" rel="noreferrer" className="hover:text-fg">Website</a>
                   <Link href="/previews" className="hover:text-fg">Preview Manager</Link>
                   <Link href="/about" className="hover:text-fg">Publishing previews</Link>
                 </span>
