@@ -206,7 +206,7 @@ export function StudioScene({ slug, clock }: { slug: string; clock: PreviewClock
     }
   });
 
-  const gold = <meshStandardMaterial color="#C5A46D" metalness={0.85} roughness={0.25} />;
+  const gold = <meshStandardMaterial color="#C0C8D2" metalness={0.85} roughness={0.25} />;
   const dark = <meshStandardMaterial color="#1d2027" metalness={0.4} roughness={0.45} />;
 
   return (
@@ -285,7 +285,7 @@ export function StudioScene({ slug, clock }: { slug: string; clock: PreviewClock
       </group>
       <mesh ref={lid} position={[0, 3.65, 0]} castShadow>
         <boxGeometry args={[3.1, 0.12, 3.1]} />
-        <meshStandardMaterial color="#C5A46D" roughness={0.5} metalness={0.3} />
+        <meshStandardMaterial color="#C0C8D2" roughness={0.5} metalness={0.3} />
       </mesh>
     </>
   );

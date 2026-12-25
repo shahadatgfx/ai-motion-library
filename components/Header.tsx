@@ -2,12 +2,12 @@
 import Link from "next/link";
 import { usePathname, useRouter } from "next/navigation";
 import { useState } from "react";
-import { Menu, Moon, Search, Sun, X } from "lucide-react";
+import { Heart, Menu, Moon, Search, Sun, Wand2, X } from "lucide-react";
 import { setTheme, useFavorites, useTheme, useBuilderSelection } from "@/lib/storage";
 
 const NAV = [
   { href: "/#library", label: "Explore Codes" },
-  { href: "/#categories", label: "Categories" },
+  { href: "/#how-to-use", label: "How to Use" },
   { href: "/prompt-builder", label: "Prompt Builder" },
   { href: "/favorites", label: "Favorites" },
   { href: "/about", label: "About" },
@@ -24,13 +24,13 @@ export function Header() {
     label === "Favorites" && favs.length ? favs.length : label === "Prompt Builder" && sel.length ? sel.length : null;
 
   return (
+    <>
     <header className="sticky top-0 z-50 border-b border-line/70 bg-bg/85 backdrop-blur-md">
       <div className="mx-auto flex h-16 max-w-7xl items-center gap-6 px-4 sm:px-6">
-        <Link href="/" className="flex items-center gap-2.5" aria-label="AI Motion Library home">
-          <span className="grid h-8 w-8 place-items-center rounded-lg border border-accent/50 bg-accent/10">
-            <svg viewBox="0 0 24 24" className="h-4 w-4 text-accent" fill="none" stroke="currentColor" strokeWidth="2"><path d="M3 18 9 6l4 8 3-5 5 9" strokeLinejoin="round" strokeLinecap="round" /></svg>
-          </span>
-          <span className="text-[15px] font-semibold tracking-tight">AI Motion Library</span>
+        <Link href="/" className="flex shrink-0 items-center gap-3" aria-label="AI Motion Library by Shahadat GFX home">
+          {/* eslint-disable-next-line @next/next/no-img-element */}
+          <img src={`${process.env.NEXT_PUBLIC_BASE_PATH || ""}/shahadat-gfx-logo.svg`} alt="Shahadat GFX" className="h-8 w-auto sm:h-9" />
+          <span className="hidden border-l border-line pl-3 text-[15px] font-semibold leading-tight tracking-tight min-[420px]:block">AI Motion<br className="sm:hidden" /> Library</span>
         </Link>
         <nav className="hidden flex-1 items-center gap-1 md:flex" aria-label="Main">
           {NAV.map((n) => {
@@ -65,5 +65,11 @@ export function Header() {
         </nav>
       )}
     </header>
+    <nav className="fixed inset-x-0 bottom-0 z-50 grid grid-cols-3 border-t border-line bg-bg/95 backdrop-blur-md md:hidden" aria-label="Mobile bottom">
+      <Link href="/#library" className="flex flex-col items-center gap-1 py-2.5 text-xs font-medium text-muted"><Search className="h-5 w-5" />Explore</Link>
+      <Link href="/prompt-builder" className="flex flex-col items-center gap-1 py-2.5 text-xs font-medium text-muted"><Wand2 className="h-5 w-5" />Builder{sel.length ? ` (${sel.length})` : ""}</Link>
+      <Link href="/favorites" className="flex flex-col items-center gap-1 py-2.5 text-xs font-medium text-muted"><Heart className="h-5 w-5" />Saved{favs.length ? ` (${favs.length})` : ""}</Link>
+    </nav>
+    </>
   );
 }

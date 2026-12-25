@@ -161,7 +161,7 @@ export function PreviewModal({ slug, onClose, onNavigate }: { slug: string; onCl
               {hasVideo && (
                 <div className="flex rounded-lg border border-line p-0.5" role="tablist" aria-label="Preview view">
                   {([["preview", "Your video", Film], ["simulated", "Simulated", Play], ["compare", "Compare", Columns2]] as const).map(([v, l, I]) => (
-                    <button key={v} role="tab" aria-selected={view === v} onClick={() => setView(v)} className={`inline-flex items-center gap-1 rounded-md px-2.5 py-1.5 text-xs ${view === v ? "bg-accent text-black" : "text-muted hover:text-fg"}`}>
+                    <button key={v} role="tab" aria-selected={view === v} onClick={() => setView(v)} className={`inline-flex items-center gap-1 rounded-md px-2.5 py-1.5 text-xs ${view === v ? "bg-fg text-bg" : "text-muted hover:text-fg"}`}>
                       <I className="h-3.5 w-3.5" />{l}
                     </button>
                   ))}

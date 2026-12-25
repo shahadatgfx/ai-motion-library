@@ -306,7 +306,7 @@ const expressionshift: DrawFn = (ctx, t, w, h) => {
   drawFace(ctx, w, h, { brows: sur * 1 + ple * 0.3, mouthRound: sur, mouthOpen: sur * 0.4 + ple * 0.3, smile: ple, squint: ple * 0.3, blink: blinkAt(t, [1, 6.3]), pitch: sur * 0.3, t });
   const lbl = sur > 0.5 ? "CURIOUS" : ple > 0.5 ? "PLEASED" : "NEUTRAL";
   ctx.font = `600 ${h * 0.05}px ui-monospace, monospace`;
-  ctx.fillStyle = "#C5A46D";
+  ctx.fillStyle = "#C0C8D2";
   ctx.textAlign = "left";
   ctx.fillText(lbl, w * 0.05, h * 0.92);
 };

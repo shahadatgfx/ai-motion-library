@@ -44,7 +44,7 @@ export const mixA = (c1: [number, number, number], c2: [number, number, number],
 ];
 export const rgb = (c: [number, number, number], a = 1) => `rgba(${c[0] | 0},${c[1] | 0},${c[2] | 0},${a})`;
 
-export const GOLD = "#C5A46D";
+export const GOLD = "#C0C8D2";
 
 export function bg(ctx: Ctx, w: number, h: number, top = "#141821", bottom = "#0B0D12") {
   const g = ctx.createLinearGradient(0, 0, 0, h);

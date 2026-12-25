@@ -509,7 +509,7 @@ export function ArchScene({ slug, clock, onBlur }: { slug: string; clock: Previe
           </mesh>
           <mesh position={[0, 3.1, 0]}>
             <boxGeometry args={[0.5, 0.3, 0.5]} />
-            <meshStandardMaterial color="#C5A46D" metalness={0.6} roughness={0.3} />
+            <meshStandardMaterial color="#C0C8D2" metalness={0.6} roughness={0.3} />
           </mesh>
         </group>
       )}
@@ -536,7 +536,7 @@ export function ArchScene({ slug, clock, onBlur }: { slug: string; clock: Previe
       <group ref={car} position={[-30, 0, 11.6]} visible={slug === "trackingshot"}>
         <mesh castShadow position={[0, 0.55, 0]}>
           <boxGeometry args={[3.6, 0.7, 1.6]} />
-          <meshStandardMaterial color="#C5A46D" metalness={0.6} roughness={0.35} />
+          <meshStandardMaterial color="#C0C8D2" metalness={0.6} roughness={0.35} />
         </mesh>
         <mesh castShadow position={[-0.2, 1.1, 0]}>
           <boxGeometry args={[1.9, 0.55, 1.45]} />

@@ -76,7 +76,7 @@ const timelapse: DrawFn = (ctx, t, w, h, D) => {
   }
   // clock
   const cx = w * 0.1, cy = h * 0.15, r = h * 0.07;
-  circle(ctx, cx, cy, r, "rgba(11,13,18,0.6)", "#C5A46D", 1.5);
+  circle(ctx, cx, cy, r, "rgba(11,13,18,0.6)", "#C0C8D2", 1.5);
   ctx.strokeStyle = "#F5F5F5";
   ctx.lineWidth = 1.5;
   ctx.beginPath();

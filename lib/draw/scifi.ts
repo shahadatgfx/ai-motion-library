@@ -212,7 +212,7 @@ const timewarp: DrawFn = (ctx, t, w, h, D) => {
     ctx.stroke();
   }
   ctx.globalCompositeOperation = "source-over";
-  circle(ctx, cx, cy, h * 0.12, "rgba(11,13,18,0.8)", "#C5A46D", 2);
+  circle(ctx, cx, cy, h * 0.12, "rgba(11,13,18,0.8)", "#C0C8D2", 2);
   const ang = t * sp * 6;
   ctx.strokeStyle = "#F5F5F5";
   ctx.lineWidth = 2;
@@ -230,7 +230,7 @@ const gravityflip: DrawFn = (ctx, t, w, h, D) => {
   const g = h * 0.85;
   ctx.fillStyle = "#2a3040";
   ctx.fillRect(0, g, w, h - g);
-  const objs = [[0.18, 0.08, "#C5A46D", "box"], [0.35, 0.06, "#8fb3ff", "ball"], [0.52, 0.1, "#e87a6a", "box"], [0.68, 0.05, "#7fd1a8", "ball"], [0.84, 0.07, "#d0d0d0", "box"]] as const;
+  const objs = [[0.18, 0.08, "#C0C8D2", "box"], [0.35, 0.06, "#8fb3ff", "ball"], [0.52, 0.1, "#e87a6a", "box"], [0.68, 0.05, "#7fd1a8", "ball"], [0.84, 0.07, "#d0d0d0", "box"]] as const;
   objs.forEach(([fx, s, c, kind], i) => {
     const lift = easeInOut(inv(1.2 + i * 0.12, 3.6 + i * 0.12, t));
     const drop = inv(D - 1.6, D - 1.6 + 0.6, t);

@@ -76,8 +76,8 @@ function MotionCardInner({ code }: { code: MotionCode }) {
           ))}
         </div>
         <div className="mt-auto flex flex-wrap gap-1.5 pt-2">
-          <button onClick={async () => { await copyText(code.code); toast(`Copied ${code.code}`); }} className="chip-btn"><Copy className="h-3.5 w-3.5" /> Code</button>
-          <button onClick={async () => { await copyText(fullPromptFor(code)); toast("Full prompt copied"); }} className="chip-btn"><Wand2 className="h-3.5 w-3.5" /> Full Prompt</button>
+          <button onClick={async () => { await copyText(fullPromptFor(code)); toast("Prompt copied. Paste it into your AI video tool."); }} className="chip-btn border-fg bg-fg font-semibold text-bg hover:text-bg"><Wand2 className="h-3.5 w-3.5" /> Copy Prompt</button>
+          <button onClick={async () => { await copyText(code.code); toast(`Copied ${code.code}`); }} className="chip-btn"><Copy className="h-3.5 w-3.5" /> Copy Code</button>
           <button
             onClick={() => {
               const r = addToBuilder(code.slug);
@@ -86,7 +86,7 @@ function MotionCardInner({ code }: { code: MotionCode }) {
             className="chip-btn"
             aria-label={`Add ${code.code} to Prompt Builder`}
           >
-            <Plus className="h-3.5 w-3.5" /> Builder
+            <Plus className="h-3.5 w-3.5" /> Add to Builder
           </button>
         </div>
       </div>

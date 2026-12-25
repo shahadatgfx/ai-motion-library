@@ -1,5 +1,7 @@
 # AI Motion Library — 100 AI Video Codes
 
+Created by **Shahadat GFX**. Live site: https://shahadatgfx3.github.io/ai-motion-library/
+
 An interactive visual reference and prompt builder for AI video creators working with Google Flow, Kling, Higgsfield, Seedance and similar image-to-video tools. Every one of the 100 codes has its own preview, built to show that specific motion.
 
 ## Quick start

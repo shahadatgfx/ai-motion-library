@@ -37,7 +37,7 @@ const seasonalpan: DrawFn = (ctx, t, w, h, D) => {
     const x = i * w - pan + w / 2;
     if (x > -50 && x < w + 50) {
       ctx.font = `700 ${h * 0.045}px ui-sans-serif, system-ui`;
-      ctx.fillStyle = "#C5A46D";
+      ctx.fillStyle = "#C0C8D2";
       ctx.textAlign = "center";
       ctx.textBaseline = "middle";
       ctx.fillText(n, x, h * 0.95);

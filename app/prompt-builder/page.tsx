@@ -151,7 +151,7 @@ function Output({ title, text, onCopy, mono }: { title: string; text: string; on
         <h2 className="text-xs font-semibold uppercase tracking-wider text-muted">{title}</h2>
         <button className="chip-btn" onClick={onCopy} disabled={!text}><Copy className="h-3.5 w-3.5" /> Copy</button>
       </div>
-      <pre className={`whitespace-pre-wrap break-words p-4 text-sm leading-relaxed text-fg/90 ${mono ? "font-mono text-accent" : "font-sans"}`}>{text || "Select at least one code to generate a prompt."}</pre>
+      <pre className={`whitespace-pre-wrap break-words p-4 text-sm leading-relaxed text-fg/90 ${mono ? "font-mono text-fg" : "font-sans"}`}>{text || "Select at least one code to generate a prompt."}</pre>
     </div>
   );
 }
