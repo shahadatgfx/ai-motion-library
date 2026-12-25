@@ -43,9 +43,6 @@ export default function Home() {
     <>
       <section className="mx-auto grid max-w-7xl items-center gap-10 px-4 pb-6 pt-14 sm:px-6 lg:grid-cols-[1.05fr_1fr] lg:pt-20">
         <div>
-          <p className="mb-3 inline-flex items-center gap-2 rounded-full border border-accent/60 px-3 py-1 text-xs font-semibold text-accent">
-            Created by Shahadat GFX
-          </p>
           <p className="mb-4 flex items-center gap-2 text-xs text-muted">
             <span className="h-1.5 w-1.5 rounded-full bg-accent" /> For Google Flow · Kling · Higgsfield · Seedance
           </p>

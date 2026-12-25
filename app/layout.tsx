@@ -29,7 +29,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
             <footer className="mt-24 border-t border-line">
               <div className="mx-auto flex max-w-7xl flex-col gap-4 px-6 py-8 text-sm text-muted sm:flex-row sm:items-center sm:justify-between">
                 <span>
-                  <span className="block text-base font-semibold text-accent">Created by Shahadat GFX</span>
+                  <span className="block text-sm">Created by <span className="font-medium text-accent">Shahadat GFX</span></span>
                   <span className="mt-1 block">AI Motion Library · 100 codes · 10 categories</span>
                 </span>
                 <span className="flex flex-wrap gap-x-4 gap-y-2">
